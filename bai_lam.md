@@ -26,3 +26,31 @@ Repository:
 | # | Bạn hỏi AI điều gì | AI gợi ý gì | Bạn giữ / sửa / bỏ, vì sao |
 |---|---|---|---|
 | 1 |  |  |  |
+
+
+git clone shoplite.bundle shoplite
+cd shoplite
+git branch...
+git remote set-url origin ....
+git push origin main
+
+
+git checkout main
+git merge --no-ff feature/bao-cao
+
+git add CHANGELOG.md
+git commit --no-edit
+
+git log --oneline --grep="...."
+git revert --no-edit <code>
+
+git rm --cached .env
+git add .gitignore
+
+git commit -m "........."
+
+git tag -a v1.0.0 -m "...."
+
+git push origin main
+
+git push origin v1.0.0
